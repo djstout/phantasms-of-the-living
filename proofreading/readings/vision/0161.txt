@@ -1,0 +1,44 @@
+II.]
+THOUGHT-TRANSFERENCE.
+73
+Behind the backs of the sitters at the table was another table, on
+which was a large alphabet, completely screened from the view of C,
+D, and E, even had they turned round and endeavoured to see it. In
+front of this alphabet sat A, whose duty was to follow the letters
+slowly and steadily with a pen, returning at once to the beginning as
+soon as he arrived at the end. At A's side sat B, with a note-book ;
+his duty was to write down the letter at which A's pen happened to
+be pointing whenever the bell rang.
+This happened whenever
+one of the sitters at the table made the simple movement
+necessary to tilt it. Under these conditions, A and B are apparently
+mere automata. C, D, and E are little more, being unconscious
+of tilting the table, which appears to them to tilt itself; but even
+if they tilted it consciously, and with a conscious desire to dictate
+words, they have no means of ascertaining at what letter A's pen is
+pointing at any particular moment; and they might tilt for ever
+without producing more than an endless series of incoherent letters.
+Things being arranged thus, a sixth operator, F, stationed himself
+apart both from the tilting table and from the alphabet, and con-
+centrated his thought on some word of his own choosing, which he
+had not communicated to the others. The three sitters at the first
+table engaged in conversation, sang, or told stories; but at intervals the
+table tilted, the bell rang, and B wrote down the letter which A's
+pen was opposite to at that moment. Now, to the astonishment of
+all concerned, these letters, when arranged in a series, turned out to
+produce a more or less close approximation to the word of which F
+was thinking.
+For the sake of comparing the results with those which pure
+accident would give, M. Richet first considers some cases of the latter
+sort. He writes the word NAPOLEON ; he then takes a box
+containing a number of letters, and makes eight draws; the eight
+letters, in the order of drawing, turn out to be U PMTDEY V
+He then places this set below the other, thus :—
+NAPOLEON
+UPMTDEYV
+Taking the number of letters in the French alphabet to be 24, the
+probability of the correspondence of any letter in the lower line with
+the letter immediately above it is, of course zt; and in the series of 8
+letters it is more probable than not that there will not be a single
+correspondence. If we reckon as a success any case where the letter
+in the lower line corresponds not only with the letter above it, but

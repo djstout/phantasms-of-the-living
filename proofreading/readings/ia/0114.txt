@@ -1,0 +1,49 @@
+26 TEE EXPERIMENTAL BASIS: [chap.
+Mr. F. Y. Edge worth, to whom these results were submitted, and
+who calculated the final column of the Table, has kmdly appended
+the following remarks : —
+" These observations constitute a chain or rather coil of evidence,
+which at first sight and upon a general view is seen to be very strong,
+but of which the full strength cannot be appreciated until the con-
+catenation of the parts is considered.
+"Viewed as a whole the Table presents the following data. There
+are in all 497 trials. Out of these thei'e are 95 successes at the first
+guess. The number of successes most probable on the hypothesis of mere
+chance is 27. The problem is one of the class which I have discussed
+in the Proceedings of the S. P. R., Vol. III., p. 190, &c. The
+approximative formula there given is not well suited to the present case,i
+in which the number of successes is very great, the probability of their
+being due to mere chance very small, in relation to the total number of
+trials. It is better to proceed directly according to the method employed
+in the paper referred to (p. 198) for the appreciation of M. Richet's
+result EPJYEIOD [see below, p. 75]. By this method,^ with the
+aid of appropriate tables,^ I find for the probability that the observed
+total of successes have resulted from some other agency than pure chance
+•999, 999, 999, 999, 999, 999, 999, 999, 98
+" Stupendous as is this probability it falls short of that which the
+complete solution of our problem yields. For, measuring and joining all
+the links of evidence according to the methods described in the paper
+referred to, I obtain a row of thirty-four nines following a decimal point.
+A fortiori, if we take account of the second guesses.
+" These figures more impressively than any words proclaim the
+certainty that the recorded observations must have resulted either from
+collusion on the part of those concerned (the hypothesis of illusion being
+excluded by the simplicity of the experiments), or from thought-
+transference of the sort which the investigators vindicate."
+A large number of trials were also made in which the group of
+agents included one or more of the Creery family ; and as bearing on
+the hypothesis of an ingenious family trick, it is worth noting that —
+except where Mr. Creery himself was thus included — the percentage
+of successes was, as a rule, not appreciably higher under these
+conditions than when the Committee alone were in the secret.* When
+1 The formula is adequate to prove that an inferior limit of the sought probability
+" Owing to the rapid convergency of the series which we have to sum, it will be found
+sufficient to evaluate two or three terms.
+3 Tables of Logarithms, and of the values of log F (a; + 1).
+■* Here, for instance, is Professor Barrett's record of a casual trial made on August 4th,
+1882 — only he and Mrs. Myers knowing the card selected. Eight cards were successively
+drawn from a pack ; of these, three were guessed completely right — two of them at the
+first attempt and the third at the second attempt ; in this last case the first guess was the
+nine of clubs, and the second the nine of spades, that being the card chosen. In addition to
+these the suit was given rightly three out of the remaining five times, the pips or court
+card twice out of the five. Immediately after this experiment the two younger sisters of

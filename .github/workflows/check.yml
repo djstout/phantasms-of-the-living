@@ -1,0 +1,64 @@
+# Remake the text from the settled readings (layout, notes, italics), rebuild the edition on every push and pull
+# request, check it, and make sure the files committed in proofreading/ and build/ are what the scripts make now.
+name: Check
+
+on:
+  push:
+  pull_request:
+
+# the check only reads the repository
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+
+      - name: Remake the text
+        run: |
+          python3 scripts/layout.py
+          python3 scripts/notes.py
+          python3 scripts/find_italics.py
+
+      - name: Build the EPUB
+        run: python3 scripts/build_epub.py
+
+      - name: Check the EPUB
+        run: |
+          python3 scripts/check_epub.py | tee check.txt
+          # no XML errors or broken links, and every leftover the build has cleared stays cleared
+          ! grep -E '^\s*(XML errors|broken internal links)\s*: [1-9]|^    \w+\s+: [1-9]' check.txt
+
+      - name: EPUBCheck
+        run: |
+          curl -sSL -o epubcheck.zip https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
+          # the checksum GitHub records for the release asset
+          echo "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c  epubcheck.zip" | sha256sum -c -
+          unzip -q epubcheck.zip
+          java -jar epubcheck-5.4.0/epubcheck.jar "build/Phantasms of the Living.epub"
+
+      - name: The committed files are up to date
+        run: |
+          git diff --exit-code -- proofreading/ \
+            || { echo "::error::run layout.py, notes.py and find_italics.py and commit what they write"; exit 1; }
+          # the EPUB records when it was built; compare everything else
+          mkdir -p /tmp/new /tmp/old
+          unzip -q "build/Phantasms of the Living.epub" -d /tmp/new
+          git show "HEAD:build/Phantasms of the Living.epub" > /tmp/old.epub
+          unzip -q /tmp/old.epub -d /tmp/old
+          sed -i '/dcterms:modified/d' /tmp/new/OEBPS/package.opf /tmp/old/OEBPS/package.opf
+          diff -r /tmp/old /tmp/new || { echo "::error::build/ is out of date: run scripts/build_epub.py and commit the EPUB"; exit 1; }

@@ -1,0 +1,43 @@
+II.]
+THOUGHT-TRANSFERENCE.
+31
+excited and confident, succeeded by a series of failures when the
+results were more anxiously awaited. It is almost inevitable that a
+percipient who has aroused interest by a marked success on several
+occasions, should feel in a way responsible for further results; and
+yet any real pre-occupation with such an idea seems likely to be
+fatal.
+The conditions are clearly unstable. But of course the first
+question for science is not whether the phenomena can be produced
+to order, but whether in a sufficient number of series the proportion
+of success to failure is markedly above the probable result of chance.
+§ 7. Before leaving this class of experiments, I may mention an
+interesting development which it has lately received. In the Revue
+Philosophique for December, 1884, M. Ch. Richet, the well-known
+savant and editor of the Revue Scientifique, published a paper, entitled
+"La Suggestion Mentale et le Calcul des Probabilités," in the first
+part of which an account is given of some experiments with
+cards precisely similar in plan to those above described. A card
+being drawn at random out of a pack, the "agent" fixed his
+attention on it, and the "percipient" endeavoured to name it.
+But M. Richet's method contained this important novelty-that
+though the success, as judged by the results of any particular series
+of trials, seemed slight (showing that he was not experimenting with
+what we should consider " good subjects"), he made the trials on a
+sufficiently extended scale to bring out the fact that the right guesses
+were on the whole, though not strikingly, above the numberthat
+pure accident would account for, and that their total was considerably
+above that number.
+This observation involves a new and striking application of the
+calculus of probabilities. Advantage is taken of the fact that the
+larger the number of trials made under conditions where success
+is purely accidental, the more nearly will the total number of successes
+attained conform to the figure which the formula of probabilities
+gives. For instance, if some one draws a card at random out of a full
+pack, and before it has been looked at by anyone present I make a
+guess at its suit, my chance of being right is, of course, 1 in 4.
+Similarly, if the process is repeated 52 times, the most probable number
+of successes, according to the strict calculus of probabilities, is 13; in
+520 trials the most probable number of successes is 130. Now, if we
+consider only a short series of 52 guesses, I may be accidentally right
+many more times than 13 or many less times. But if the series be

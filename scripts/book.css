@@ -1,0 +1,1143 @@
+/* Anamnesis Edition stylesheet: KOReader (CREngine), Kindle, Apple Books and phones. Shared with the other Anamnesis Editions. */
+body {
+  margin: 0;
+  padding: 0 0.2em;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+a {
+  color: #1b355c;
+  text-decoration: underline;
+}
+
+/* Title Page (fits cleanly on 1 Kindle screen) */
+.title-page {
+  text-align: center;
+  margin: 12% 0 0 0;
+  padding: 0;
+}
+.title-page p, .title-page h1 {
+  text-align: center;
+  text-indent: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+.edition-tag {
+  font-size: 0.78em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8b6324;
+  margin: 0 0 1.2em 0;
+}
+.book-title {
+  font-size: 1.9em;
+  line-height: 1.22;
+  color: #1b355c;
+  font-weight: bold;
+  letter-spacing: 0.03em;
+  margin: 0 0 0.6em 0;
+}
+.ornament-rule {
+  border: none;
+  border-top: 2px solid #8b6324;
+  width: 28%;
+  margin: 1.1em auto;
+}
+.book-by {
+  font-style: italic;
+  font-size: 0.9em;
+  margin: 0.8em 0 0.4em 0;
+}
+.book-author {
+  font-size: 1.15em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  color: #1b355c;
+  margin: 0.15em 0;
+}
+.book-and {
+  font-style: italic;
+  font-size: 0.86em;
+  margin: 0.15em 0;
+}
+.book-author-sub {
+  font-size: 0.78em;
+  line-height: 1.45;
+  margin: 0.9em auto 2em;
+}
+.colophon-small {
+  font-size: 0.8em;
+  letter-spacing: 0.06em;
+  color: #8b6324;
+  margin-top: 2.2em;
+}
+
+/* Frontispiece & Epigraphs Pages */
+.frontispiece-page {
+  margin-top: 4%;
+  text-align: center;
+}
+.epigraph-page {
+  margin: 8% 0.4em 0 0.4em;
+}
+.epigraph {
+  border-left: 2px solid #8b6324;
+  padding: 0.15em 0 0.15em 0.9em;
+  margin: 0 0 1.4em 0;
+}
+.epigraph p {
+  text-indent: 0;
+  text-align: left;
+  font-size: 0.92em;
+  line-height: 1.5;
+  margin: 0 0 0.35em 0;
+}
+.epigraph p.epigraph-attr {
+  text-align: right;
+  font-size: 0.86em;
+  color: #1b355c;
+  margin: 0;
+}
+.section-rule {
+  border: none;
+  border-top: 1px solid #c9bea8;
+  width: 36%;
+  margin: 1.8em auto;
+}
+.colophon {
+  font-size: 0.84em;
+  line-height: 1.5;
+}
+.colophon p {
+  text-indent: 0;
+}
+.colophon-imprint {
+  text-align: center;
+  margin: 0 0 1.2em 0;
+}
+.colophon-note {
+  text-align: left;
+  margin: 0;
+}
+
+/* Clean, Scannable In-Book TOC (CREngine-safe, zero flexbox!) */
+h2.toc-group {
+  font-size: 0.84em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #8b6324;
+  margin: 1.2em 0 0.45em 0;
+  border-bottom: 1px solid #c9bea8;
+  padding-bottom: 0.2em;
+  text-align: left;
+  page-break-after: avoid;
+}
+ul.toc-list {
+  list-style: none;
+  margin: 0 0 0.8em 0;
+  padding: 0;
+}
+ul.toc-list li {
+  margin: 0.42em 0;
+  padding: 0.08em 0;
+  line-height: 1.38;
+  text-align: left;
+}
+ul.toc-list a {
+  color: #1b355c;
+  text-decoration: none;
+}
+.toc-pg {
+  font-size: 0.84em;
+  font-style: italic;
+  color: #8b6324;
+}
+
+/* Chapter Openers (proven Kindle Colorsoft / KOReader style) */
+.chapter-header {
+  text-align: center;
+  margin: 1.6em 0 1.5em 0;
+  page-break-after: avoid;
+}
+.chapter-kicker {
+  font-size: 0.76em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #8b6324;
+  margin: 0 0 0.65em 0;
+  text-indent: 0;
+  text-align: center;
+}
+.chapter-header h1 {
+  font-size: 1.55em;
+  line-height: 1.24;
+  color: #1b355c;
+  margin: 0 0 0.4em 0;
+  padding: 0.45em 0;
+  border-top: 3px double #8b6324;
+  border-bottom: 3px double #8b6324;
+  font-weight: bold;
+  text-align: center;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+.chapter-subtitle {
+  font-size: 0.9em;
+  font-style: italic;
+  margin: 0.35em 0 0 0;
+  text-align: center;
+  text-indent: 0;
+}
+.chapter-fleuron {
+  font-size: 1.15em;
+  line-height: 1;
+  color: #8b6324;
+  margin: 0.45em 0 0 0;
+  text-align: center;
+  text-indent: 0;
+}
+
+/* Refined Title-Case Section Headings */
+h2.section-heading {
+  font-size: 1.08em;
+  font-weight: bold;
+  color: #1b355c;
+  text-align: left;
+  margin: 1.45em 0 0.45em 0;
+  line-height: 1.3;
+  page-break-after: avoid;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+/* Clean Classic Book Prose */
+p {
+  margin: 0 0 0.22em 0;
+  text-indent: 1.25em;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  orphans: 2;
+  widows: 2;
+}
+p.first {
+  text-indent: 0;
+}
+p.signature {
+  text-indent: 0;
+  text-align: right;
+  font-style: italic;
+  color: #1b355c;
+  margin: 0.8em 0 1em 0;
+}
+p.scene-break {
+  text-indent: 0;
+  text-align: center;
+  color: #8b6324;
+  font-size: 0.88em;
+  margin: 1.1em 0;
+}
+
+/* Illustrations / Plates (CREngine-safe, zero vh!) */
+div.figure {
+  text-align: center;
+  margin: 1.25em 0;
+  padding: 0.3em 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+p.figure-img {
+  text-indent: 0;
+  text-align: center;
+  margin: 0 0 0.45em 0;
+}
+p.figure-img img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #c9bea8;
+}
+p.figure-title {
+  text-indent: 0;
+  text-align: center;
+  font-size: 0.88em;
+  font-weight: bold;
+  font-style: italic;
+  color: #1b355c;
+  margin: 0 0 0.2em 0;
+  line-height: 1.35;
+}
+p.figure-caption {
+  text-indent: 0;
+  text-align: center;
+  font-size: 0.82em;
+  line-height: 1.4;
+  margin: 0;
+}
+/* The book's figures are line drawings: no frame */
+div.figure.line-drawing p.figure-img img {
+  border: none;
+}
+/* The marginal notes, which the book prints in small bold type beside the text: each set before the paragraph it
+   stands beside */
+p.gloss {
+  text-indent: 0;
+  text-align: left;
+  font-size: 0.78em;
+  font-weight: bold;
+  line-height: 1.35;
+  color: #5b4a2e;
+  margin: 1em 0 0.35em 0;
+  padding-left: 0.6em;
+  border-left: 2px solid #c9b48a;       /* the rule of Cosmic Consciousness's side comments */
+  page-break-after: avoid;
+  break-after: avoid;
+}
+p.gloss + p.gloss {
+  margin-top: 0.25em;
+}
+/* Figures at their printed size: side by side in a row, or at the right of the text, which runs round them */
+div.figure-row {
+  text-align: center;
+  margin: 1.25em 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+div.figure.row {
+  display: inline-block;
+  vertical-align: bottom;
+  min-width: 7em;
+  margin: 0 3%;
+  padding: 0;
+}
+div.figure.float {
+  float: right;
+  min-width: 8em;
+  margin: 0.3em 0 0.5em 1em;
+  padding: 0;
+}
+div.figure.row p.figure-img img,
+div.figure.float p.figure-img img {
+  width: 100%;
+  border: none;
+}
+
+/* Footnotes */
+a.fn-ref {
+  font-size: 0.72em;
+  vertical-align: super;
+  line-height: 0;
+  text-decoration: none;
+  color: #1b355c;
+  font-weight: bold;
+  padding: 0 0.14em;
+}
+section.footnotes {
+  margin-top: 2em;
+  padding-top: 0.9em;
+  border-top: 1px solid #c9bea8;
+  font-size: 0.88em;
+  line-height: 1.45;
+  text-align: left;
+}
+h2.footnotes-heading {
+  font-size: 0.86em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8b6324;
+  margin: 0 0 0.7em 0;
+  page-break-after: avoid;
+}
+aside.footnote {
+  margin: 0 0 0.7em 0;
+  padding-left: 0.65em;
+  border-left: 2px solid #c9bea8;
+}
+aside.footnote p {
+  text-indent: 0;
+  text-align: left;
+  margin: 0 0 0.35em 0;
+}
+.fn-num {
+  font-weight: bold;
+  color: #1b355c;
+}
+a.fn-back {
+  text-decoration: none;
+  color: #8b6324;
+  margin-left: 0.25em;
+}
+
+/* Thumb-friendly Interactive A–Z Index */
+.az-bar {
+  text-align: center;
+  font-size: 0.95em;
+  line-height: 2.1;
+  margin: 0.4em 0 1em 0;
+  padding: 0.45em 0.25em;
+  border-top: 1px solid #c9bea8;
+  border-bottom: 1px solid #c9bea8;
+}
+.az-bar a {
+  color: #1b355c;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.12em 0.3em;
+  display: inline-block;
+}
+h2.idx-letter {
+  font-size: 1.15em;
+  font-weight: bold;
+  color: #1b355c;
+  margin: 1em 0 0.3em 0;
+  padding-bottom: 0.15em;
+  border-bottom: 2px solid #8b6324;
+  text-align: left;
+  page-break-after: avoid;
+}
+p.idx-entry {
+  margin: 0.22em 0;
+  padding: 0.08em 0 0.22em 0;
+  border-bottom: 1px solid #d8dde4;
+  font-size: 0.9em;
+  line-height: 1.55;
+  text-indent: 0;
+  text-align: left;
+}
+a.idx-link, a.xref {
+  color: #1b355c;
+  text-decoration: underline;
+  padding: 0.05em 0.1em;
+}
+span.pb {
+  display: inline;
+}
+
+/* An Experiment with Time */
+.sc, .run-in {
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+}
+.run-in {
+  font-weight: normal;
+}
+p.idx-sub {
+  padding-left: 1.4em;
+}
+p.idx-subsub {
+  padding-left: 2.8em;
+}
+p.readers-note {
+  font-size: 0.9em;
+  font-style: italic;
+}
+p.press-source {
+  text-indent: 0;
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+  color: #1b355c;
+  margin: 1.2em 0 0.25em 0;
+  page-break-after: avoid;
+}
+blockquote.press {
+  margin: 0 0 0.5em 1em;
+  font-size: 0.95em;
+}
+.fn-page {
+  font-size: 0.85em;
+  color: #8b6324;
+  white-space: nowrap;
+}
+div.cover {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+div.cover img {
+  max-width: 100%;
+  height: auto;
+}
+.colophon-note {
+  font-size: 0.78em;
+  text-indent: 0;
+  margin-top: 1.4em;
+}
+
+p.idx-pb {
+  margin: 0;
+  padding: 0;
+  text-indent: 0;
+  line-height: 0;
+}
+
+/* A quotation's source, set under it on the right */
+p.quote-source {
+  text-indent: 0;
+  text-align: right;
+  font-size: 0.9em;
+  margin: 0.2em 0 0.6em 0;
+}
+
+/* The passages the book sets in smaller type, "written more particularly for specialists" */
+p.small-print {
+  font-size: 0.88em;
+  line-height: 1.45;
+}
+p.poem.first {
+  text-indent: 1.5em;
+}
+p.poem.stanza {
+  margin-top: 0.8em;
+}
+
+/* Tertium Organum */
+.book-subtitle {
+  text-indent: 0;
+  font-style: italic;
+  font-size: 0.95em;
+  line-height: 1.4;
+  margin: 0.4em 0 0.8em 0;
+}
+p.chapter-summary {
+  text-indent: 0;
+  text-align: justify;
+  font-size: 0.86em;
+  line-height: 1.45;
+  font-style: italic;
+  margin: 0 0.6em 1.4em 0.6em;
+}
+p.display {
+  text-indent: 0;
+  text-align: center;
+  font-style: italic;
+  margin: 0.5em 0;
+}
+p.display.roman {
+  font-style: normal;
+}
+p.cont {
+  text-indent: 0;
+}
+p.verse {
+  text-indent: 0;
+  text-align: left;
+  margin: 0.6em 0 0.6em 2em;
+}
+span.verse-indent {
+  display: inline-block;
+  width: 1.2em;
+}
+h3.subheading {
+  font-size: 0.95em;
+  font-weight: bold;
+  text-align: left;
+  margin: 1em 0 0.5em 0;
+  page-break-after: avoid;
+}
+div.signature {
+  margin: 1em 0;
+}
+div.signature p {
+  text-indent: 0;
+  text-align: right;
+  margin: 0;
+}
+div.signature p:first-child {
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+p.toc-summary {
+  text-indent: 0;
+  font-size: 0.8em;
+  line-height: 1.4;
+  color: #555;
+  margin: 0.15em 0 0 0;
+}
+div.table-wrap {
+  margin: 1em 0;
+  overflow-x: auto;
+}
+table.book-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.86em;
+  line-height: 1.35;
+}
+table.book-table td, table.book-table th {
+  border: 1px solid #c9bea8;
+  padding: 0.3em 0.45em;
+  vertical-align: top;
+  text-align: left;
+}
+dl.four-forms {
+  margin: 0 0 1.2em 0;
+}
+dl.four-forms dt {
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  color: #8b6324;
+  margin: 0.7em 0 0.1em 0;
+  page-break-after: avoid;
+}
+dl.four-forms dd {
+  margin: 0 0 0 0.8em;
+  line-height: 1.45;
+}
+
+/* The Table of the Four Forms, turned on its side: a row for each of the book's ten headings, a column per form */
+div.four-forms-wrap {
+  margin: 1em 0 1.5em 0;
+}
+table.four-forms {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.72em;
+  line-height: 1.3;
+}
+table.four-forms th,
+table.four-forms td {
+  border: 1px solid #8a8070;
+  padding: 0.3em 0.35em;
+  vertical-align: top;
+  text-align: left;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+table.four-forms thead th {
+  font-variant: small-caps;
+  text-align: center;
+  font-weight: bold;
+}
+table.four-forms tbody th {
+  font-variant: small-caps;
+  font-weight: bold;
+  width: 17%;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+
+/* The book's three sizes of type: the text; extracts, in smaller type; comments set beside the extracts, smaller
+   still, here set in from the margin under a rule */
+p.extract, div.poem.extract {
+  font-size: 0.92em;
+  line-height: 1.42;
+}
+p.comment, div.poem.comment {
+  font-size: 0.84em;
+  line-height: 1.4;
+  color: #3a3a3a;
+  margin-left: 1.2em;
+  padding-left: 0.7em;
+  border-left: 2px solid #c9b48a;
+}
+p.comment {
+  text-indent: 0;
+  margin-top: 0.3em;
+  margin-bottom: 0.3em;
+}
+p.centre {
+  text-indent: 0;
+  text-align: center;
+}
+p.right {
+  text-indent: 0;
+  text-align: right;
+}
+p.comment.centre {
+  border-left: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+/* Verse */
+div.poem {
+  margin: 0.6em 0 0.6em 1.6em;
+}
+div.poem p.line {
+  margin: 0;
+  text-indent: -1.2em;
+  padding-left: 1.2em;
+  text-align: left;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+div.poem p.line.indent {
+  padding-left: 2.4em;
+}
+div.poem p.line.stanza {
+  margin-top: 0.7em;
+}
+div.poem.comment {
+  margin-left: 1.2em;
+}
+
+/* Parts and chapters */
+.part-header {
+  text-align: center;
+  margin: 2.2em 0 1.2em 0;
+  page-break-after: avoid;
+}
+.part-header.solo {
+  margin-top: 3em;
+}
+.part-number {
+  font-size: 0.8em;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8b6324;
+  margin: 0 0 0.5em 0;
+  text-indent: 0;
+  text-align: center;
+}
+h1.part-title {
+  font-size: 1.6em;
+  line-height: 1.25;
+  color: #1b355c;
+  font-weight: bold;
+  margin: 0 0 0.6em 0;
+  text-align: center;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+.chapter-header .chapter-title {
+  font-size: 1.45em;
+  line-height: 1.24;
+  color: #1b355c;
+  margin: 0 0 0.4em 0;
+  padding: 0.45em 0;
+  border-top: 3px double #8b6324;
+  border-bottom: 3px double #8b6324;
+  font-weight: bold;
+  text-align: center;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+.chapter-dates {
+  font-size: 0.9em;
+  font-style: italic;
+  margin: 0.2em 0 0 0;
+  text-align: center;
+  text-indent: 0;
+}
+h2.section-number, h3.section-number, h4.section-number {
+  font-size: 1em;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  color: #8b6324;
+  text-align: center;
+  margin: 1.3em 0 0.6em 0;
+  page-break-after: avoid;
+}
+
+/* The title page's epigraph, and the dedication */
+p.title-epigraph {
+  font-style: italic;
+  font-size: 0.9em;
+  line-height: 1.4;
+  text-align: center;
+  text-indent: 0;
+  margin: 1.2em 1em;
+}
+.dedication-page {
+  text-align: center;
+  margin-top: 2.5em;
+}
+.dedication-page p {
+  text-indent: 0;
+  text-align: center;
+}
+
+/* The list of works quoted, and the references in the text linked to it */
+p.work {
+  text-indent: -1.8em;
+  padding-left: 1.8em;
+  margin: 0 0 0.35em 0;
+  text-align: left;
+}
+span.work-no {
+  font-weight: bold;
+  color: #1b355c;
+}
+span.cited {
+  display: block;
+  font-size: 0.8em;
+  color: #6b6b6b;
+  text-indent: 0;
+}
+a.wref {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted #8b6324;
+}
+.dedication-page p {
+  text-align: justify;
+  text-indent: 1.25em;
+}
+.dedication-page p.centre { text-align: center; text-indent: 0; }
+.dedication-page p.right { text-align: right; text-indent: 0; margin-top: 0.8em; }
+.dedication-page p.first { text-indent: 0; margin-top: 0.6em; }
+
+/* Pascal's amulet, in the note on p. 227 */
+div.amulet {
+  margin: 0.8em 0 0.4em 0;
+  font-size: 0.92em;
+  line-height: 1.3;
+}
+div.amulet p {
+  margin: 0 0 0 1.5em;
+  text-indent: 0;
+  text-align: left;
+}
+div.amulet p.a-out { margin-left: 0.5em; }
+div.amulet p.a-indent { margin-left: 2.5em; }
+div.amulet p.a-far { margin-left: 8em; }
+div.amulet p.a-centre,
+div.amulet p.a-feu { margin-left: 0; text-align: center; }
+div.amulet p.a-feu { margin-top: 0.2em; margin-bottom: 0.2em; }
+div.amulet p.a-cross { margin: 0.4em 0; text-align: center; }
+div.amulet p.a-cross.right { text-align: right; }
+div.amulet p.a-cross img { width: 2.6em;
+  height: auto; }
+div.amulet span.a-big { font-size: 1.2em; }
+div.amulet span.a-above { vertical-align: 0.5em; font-size: 0.85em; text-decoration: underline; }
+div.amulet span.a-lead {
+  display: inline-block;
+  width: 5em;
+  border-bottom: 1px solid currentColor;
+  margin-left: 0.2em;
+  vertical-align: 0.3em;
+}
+div.amulet p.a-feu span.a-lead { width: 6em; margin: 0 0.2em; }
+div.amulet hr.a-rule {
+  width: 60%;
+  margin: 0.3em 0 0.3em 1.5em;
+  border: 0;
+  border-top: 1px solid currentColor;
+}
+
+/* Mysticism: the bibliography, set as the book sets it */
+h2.bib-part {
+  font-size: 1.05em;
+  text-align: center;
+  letter-spacing: 0.08em;
+  margin: 1.6em 0 0.8em 0;
+  page-break-after: avoid;
+}
+span.bib-part-title {
+  font-size: 0.9em;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+p.bib-scheme, p.bib-parts {
+  text-indent: 0;
+  text-align: center;
+  font-size: 0.9em;
+  margin: 0.4em 0 1em 0;
+}
+p.bib-parts {
+  text-align: left;
+}
+h3.bib-author {
+  font-size: 0.95em;
+  font-weight: bold;
+  text-align: left;
+  margin: 1.1em 0 0.3em 0;
+  page-break-after: avoid;
+}
+p.bib-entry, p.bib-note {
+  font-size: 0.9em;
+  text-indent: -1.2em;
+  margin: 0.15em 0 0.15em 1.2em;
+  text-align: left;
+}
+p.bib-note {
+  font-style: normal;
+  color: #444;
+  margin-left: 2em;
+}
+span.bib-label {
+  font-variant: small-caps;
+  color: #6b5326;
+  margin-right: 0.3em;
+}
+p.bib-more {
+  margin-left: 2.4em;
+}
+
+/* Process and Reality: the Abstract of each Part, its sections set with hanging numerals */
+h2.abstract-chapter {
+  font-size: 1em;
+  font-weight: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #1b355c;
+  margin: 1.4em 0 0.6em 0;
+}
+p.abstract-section {
+  text-indent: -2.2em;
+  margin: 0 0 0.35em 2.2em;
+  text-align: left;
+  font-size: 0.92em;
+  line-height: 1.45;
+}
+span.abstract-num {
+  display: inline-block;
+  width: 2.2em;
+  text-indent: 0;
+}
+p.section-title {
+  text-indent: 0;
+  text-align: center;
+  font-style: italic;
+  margin: -0.4em 0 0.8em 0;
+}
+h2.idx-part {
+  font-size: 1.1em;
+  font-weight: normal;
+  letter-spacing: 0.06em;
+  text-align: center;
+  color: #1b355c;
+  margin: 1.6em 0 0.6em 0;
+}
+/* the italic heads in Part I, ch. II: The Categories of Existence, ... */
+h3.subheading {
+  font-weight: normal;
+  font-style: italic;
+  text-align: center;
+}
+
+/* (From The Idea of the Holy, unused here) the numbered verses of the Bhagavad-Gita (Appendix II), the list of Appendix XII, the
+   section heads under a chapter in the contents, and verse within a note */
+p.numbered-verse {
+  text-indent: -1.8em;
+  padding-left: 1.8em;
+  margin: 0.45em 0 0.45em 0.8em;
+}
+span.verse-num, span.item-num {
+  display: inline-block;
+  width: 1.8em;
+  text-indent: 0;
+  color: #8b6324;
+  font-size: 0.9em;
+}
+p.list-item {
+  text-indent: -1.8em;
+  padding-left: 1.8em;
+  margin: 0.2em 0 0.2em 0.8em;
+}
+span.toc-sub {
+  font-size: 0.88em;
+  font-style: italic;
+  padding-left: 1.2em;
+}
+aside.footnote span.note-line {
+  display: block;
+  padding-left: 2em;
+  text-indent: -1em;
+}
+aside.footnote span.note-prose {
+  display: block;
+  text-indent: 0;
+}
+
+/* Space, Time, and Deity */
+p.toc-volume {
+  text-align: center;
+  text-indent: 0;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  margin: 1.8em 0 0.2em 0;
+}
+span.toc-orig {
+  color: #6b6b6b;
+}
+
+/* Human Personality: the tables of the appendices */
+table.data {
+  border-collapse: collapse;
+  margin: 0 auto;
+  font-size: 0.86em;
+  line-height: 1.35;
+}
+table.data caption {
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+  padding-bottom: 0.4em;
+}
+table.data td, table.data th {
+  border: 1px solid #c9bea8;
+  padding: 0.3em 0.45em;
+  vertical-align: top;
+  text-align: center;
+}
+table.data th {
+  font-weight: normal;
+  font-style: italic;
+}
+table.data td.text {
+  text-align: left;
+}
+table.data td.total, table.data tr.total td {
+  font-weight: bold;
+}
+/* The diagram of Léonie's three states: the shaded spaces are absence of consciousness */
+table.diagram td {
+  width: 18%;
+}
+table.diagram td.shade {
+  background-color: #b9b2a4;
+}
+/* The Kurigalzu inscription: the cut lines between sections of the cylinder */
+table.inscription td {
+  border: none;
+  text-align: left;
+  padding: 0.15em 0.4em;
+}
+table.inscription td.cut {
+  border-left: 1px solid #8a7f6a;
+}
+table.inscription td.gloss {
+  font-style: italic;
+  padding-left: 1em;
+}
+/* Messages sent and received, side by side */
+table.parallel {
+  width: 100%;
+  table-layout: fixed;
+}
+table.parallel td {
+  width: 50%;
+}
+div.book-table-figure p.figure-img img {
+  max-width: 100%;
+}
+p.stars {
+  text-align: center;
+  text-indent: 0;
+  letter-spacing: 0.4em;
+  margin: 1em 0;
+}
+b.secno {
+  font-weight: bold;
+}
+a.secno-link {
+  color: inherit;
+  text-decoration: none;
+}
+p.glossary-entry {
+  text-indent: -1.2em;
+  padding-left: 1.2em;
+  margin: 0.4em 0;
+}
+.title-page p.title-gap {
+  margin-top: 0.8em;
+}
+/* Phantasms: a table's own notes (*, †, ‡), set below it */
+table.data td.tnote {
+  border: none;
+  font-size: 0.92em;
+  padding-top: 0.5em;
+}
+/* Phantasms: a numbered series of trials and their results */
+table.series td {
+  border: none;
+  padding: 0.05em 0.6em 0.05em 0;
+}
+/* Phantasms: the 400 guesses of two digits (p. 654); each pair of rows is one block of 20 trials */
+table.digits {
+  font-size: 0.78em;
+}
+table.digits td, table.digits th {
+  padding: 0.1em 0.25em;
+  border-top: none;
+  border-bottom: none;
+}
+table.digits th {
+  font-style: normal;
+}
+table.digits tr.k td, table.digits tr.k th {
+  border-top: 1px solid #c9bea8;
+}
+table.digits tr.m td, table.digits tr.m th {
+  border-bottom: 1px solid #c9bea8;
+}
+table.digits b {
+  font-weight: bold;
+}
+table.guesses td.head {
+  text-align: center;
+  padding-top: 0.6em;
+}
+.sc {
+  font-variant: small-caps;
+}
+/* Phantasms: the Table of Numbered Cases (pp. 707–722) */
+table.cases {
+  font-size: 0.8em;
+}
+table.cases td {
+  vertical-align: middle;
+  padding: 0.15em 0.35em;
+}
+table.cases td.caseno {
+  font-weight: bold;
+}
+table.cases tr.vol td {
+  font-style: italic;
+  border-left: none;
+  border-right: none;
+}
+/* lines braced together: the brace closes a group of names, and opens a group of letters */
+.brace-r, .brace-l, .stack {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: left;
+}
+.brace-r {
+  border-right: 1px solid #555;
+  border-radius: 0 0.5em 0.5em 0;
+  padding-right: 0.35em;
+  margin-right: 0.2em;
+}
+.brace-l {
+  border-left: 1px solid #555;
+  border-radius: 0.5em 0 0 0.5em;
+  padding-left: 0.35em;
+}
+p.table-section {
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  margin-top: 1.2em;
+}
+table.key td {
+  border: none;
+  padding: 0.05em 0.4em;
+}
+table.key td.head {
+  text-align: center;
+  font-variant: small-caps;
+  padding-top: 0.6em;
+}
+table.analysis td {
+  padding: 0.05em 0.5em;
+}
+
+/* The anagram of i. 78: letters in columns */
+div.anagram {
+  margin: 0.6em 0;
+  text-align: center;
+}
+p.ana-row {
+  text-indent: 0;
+  text-align: center;
+  margin: 0;
+  line-height: 1.3;
+}
+span.ana-cell {
+  display: inline-block;
+  width: 1.05em;
+  text-align: center;
+}

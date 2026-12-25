@@ -1,0 +1,43 @@
+0.0491 0.0509 0.0841 0.0669	II.]
+0.2804 0.0494 0.6519 0.0654	THOUGHT-TRANSFERENCE.
+0.8411 0.0494 0.8715 0.0625	73
+0.0467 0.0872 0.8692 0.1047	Behind the backs of the sitters at the table was another table, on
+0.0491 0.1076 0.8738 0.1265	which was a large alphabet, completely screened from the view of C,
+0.0491 0.1279 0.8715 0.1483	D, and E, even had they turned round and endeavoured to see it. In
+0.0465 0.1462 0.8717 0.1716	front of this alphabet sat A, whose duty was to follow the letters
+0.0491 0.1700 0.8715 0.1890	slowly and steadily with a pen, returning at once to the beginning as
+0.0491 0.1904 0.8738 0.2093	soon as he arrived at the end. At A's side sat B, with a note-book ;
+0.0467 0.2108 0.8715 0.2311	his duty was to write down the letter at which A's pen happened to
+0.0491 0.2326 0.8715 0.2515	be pointing whenever the bell rang. This happened whenever
+0.0466 0.2513 0.8716 0.2727	one of the sitters at the table made the simple movement
+0.0467 0.2746 0.8692 0.2936	necessary to tilt it. Under these conditions, A and B are apparently
+0.0444 0.2950 0.8715 0.3140	mere automata. C, D, and E are little more, being unconscious
+0.0444 0.3154 0.8692 0.3358	of tilting the table, which appears to them to tilt itself; but even
+0.0421 0.3358 0.8715 0.3561	if they tilted it consciously, and with a conscious desire to dictate
+0.0467 0.3561 0.8692 0.3780	words, they have no means of ascertaining at what letter A's pen is
+0.0467 0.3779 0.8692 0.3983	pointing at any particular moment; and they might tilt for ever
+0.0467 0.3996 0.8715 0.4186	without producing more than an endless series of incoherent letters.
+0.0467 0.4200 0.8715 0.4404	Things being arranged thus, a sixth operator, F, stationed himself
+0.0444 0.4419 0.8715 0.4608	apart both from the tilting table and from the alphabet, and con-
+0.0466 0.4606 0.8692 0.4831	centrated his thought on some word of his own choosing, which he
+0.0467 0.4826 0.8692 0.5000	had not communicated to the others. The three sitters at the first
+0.0444 0.5043 0.8692 0.5233	table engaged in conversation, sang, or told stories; but at intervals the
+0.0443 0.5247 0.8692 0.5457	table tilted, the bell rang, and B wrote down the letter which A's
+0.0444 0.5465 0.8715 0.5654	pen was opposite to at that moment. Now, to the astonishment of
+0.0444 0.5654 0.8668 0.5858	all concerned, these letters, when arranged in a series, turned out to
+0.0444 0.5887 0.8668 0.6077	produce a more or less close approximation to the word of which F
+0.0420 0.6075 0.2080 0.6280	was thinking.
+0.0864 0.6308 0.8668 0.6497	For the sake of comparing the results with those which pure
+0.0444 0.6496 0.8692 0.6701	accident would give, M. Richet first considers some cases of the latter
+0.0444 0.6700 0.8692 0.6919	sort. He writes the word NAPOLEON ; he then takes a box
+0.0444 0.6933 0.8692 0.7123	containing a number of letters, and makes eight draws; the eight
+0.0444 0.7122 0.8621 0.7327	letters, in the order of drawing, turn out to be U PMTDEYV
+0.0444 0.7339 0.6215 0.7544	He then places this set below the other, thus:-
+0.3364 0.7558 0.5654 0.7703	NAPOLEON
+0.3411 0.7762 0.5654 0.7907	UPMTDEYV
+0.0444 0.7965 0.8668 0.8169	Taking the number of letters in the French alphabet to be 24, the
+0.0444 0.8169 0.8668 0.8373	probability of the correspondence of any letter in the lower line with
+0.0418 0.8332 0.8671 0.8613	the letter immediately above it is, of course 2t; and in the series of 8
+0.0396 0.8588 0.8669 0.8794	letters it is more probable than not that there will not be a single
+0.0421 0.8808 0.8668 0.8997	correspondence. If we reckon as a success any case where the letter
+0.0397 0.8996 0.8668 0.9201	in the lower line correspondsnot only with the letter above it,but

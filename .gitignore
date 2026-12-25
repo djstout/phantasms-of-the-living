@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/*.tmp.epub
+# Full-resolution page images of the two volumes (over GitHub's file limit), from the Internet Archive items
+# phantasmsoflivin01gurn and phantasmsoflivin02gurniala (their _jp2.zip). Used for Vision readings, crops, figures
+# and italics.
+original/*page images.zip
+original/pages/
+
+# The typeset PDF, rebuilt from the EPUB
+build/*.pdf
+
+# Scan crops handed over as cover references
+build/cover-ref/
+
+# The two further copies of each volume (hOCR, page numbers, page images), for scripts/reconcile.py. Fetched from
+# their Internet Archive items; see docs/plan.md.
+original/witnesses/
+
+# Logs of the long reading runs
+build/*.log
